@@ -1,0 +1,71 @@
+{
+  "Bottom.stl": {
+    "triangles": 44208,
+    "points": 19984,
+    "solid_closed": false,
+    "non_manifolds": true,
+    "volume_mm3": 10232.4,
+    "bbox_min": [
+      -38.68,
+      35.0,
+      -1.0
+    ],
+    "bbox_max": [
+      38.68,
+      85.0,
+      5.0
+    ],
+    "size_xyz_mm": [
+      77.37,
+      50.0,
+      6.0
+    ],
+    "section_zmid_contours": 33
+  },
+  "Inner.stl": {
+    "triangles": 61216,
+    "points": 30594,
+    "solid_closed": false,
+    "non_manifolds": true,
+    "volume_mm3": 2619.9,
+    "bbox_min": [
+      -35.0,
+      -77.0,
+      -3.0
+    ],
+    "bbox_max": [
+      25.0,
+      -43.0,
+      1.0
+    ],
+    "size_xyz_mm": [
+      60.0,
+      34.0,
+      4.0
+    ],
+    "section_zmid_contours": 4
+  },
+  "Top.stl": {
+    "triangles": 44208,
+    "points": 20029,
+    "solid_closed": false,
+    "non_manifolds": true,
+    "volume_mm3": 10240.4,
+    "bbox_min": [
+      -38.68,
+      -25.0,
+      -1.0
+    ],
+    "bbox_max": [
+      38.68,
+      25.0,
+      5.0
+    ],
+    "size_xyz_mm": [
+      77.37,
+      50.0,
+      6.0
+    ],
+    "section_zmid_contours": 34
+  }
+}

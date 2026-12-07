@@ -1,0 +1,17 @@
+# Original-Modelldateien von MakerWorld: NICHT weitergeben (Lizenz des Urhebers)
+00_Original/*.stl
+00_Original/*.3mf
+# FreeCAD-Dateien enthalten die Original-Netze eingebettet -> lokal per build_model.py erzeugen
+02_FreeCAD/*.FCStd
+*.FCBak
+# Höhenkarte zeigt das Original-Design im Detail
+01_Analyse/hoehenkarten.png
+
+# Python / Tools
+tools/.venv/
+__pycache__/
+*.pyc
+
+# PlatformIO
+04_Firmware/.pio/
+04_Firmware/.vscode/

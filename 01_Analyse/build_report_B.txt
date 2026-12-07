@@ -1,0 +1,8 @@
+Hohlraum: 8.20 mm hoch (z -4.10 .. 4.10)
+USB-C Mitte z=-0.87 (Baugruppe)
+Traeger: 59.9 x 33.9 x 8.00 mm, gueltig=True
+XIAO-Bauteile  Ueberlappung mit Traeger:   0.00 mm3 | Oberkante z=-0.90 (Hohlraum +4.10)
+USB-C          Ueberlappung mit Traeger:   0.00 mm3 | Oberkante z=0.76 (Hohlraum +4.10)
+Akku           Ueberlappung mit Traeger:   0.00 mm3 | Oberkante z=0.50 (Hohlraum +4.10)
+RX-Platine     Ueberlappung mit Traeger:   0.00 mm3 | Oberkante z=3.20 (Hohlraum +4.10)
+Spule          Ueberlappung mit Traeger:   0.00 mm3 | Oberkante z=-2.60 (Hohlraum +4.10)
